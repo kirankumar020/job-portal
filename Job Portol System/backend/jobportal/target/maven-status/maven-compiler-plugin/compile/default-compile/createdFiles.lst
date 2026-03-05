@@ -1,0 +1,6 @@
+com\kiran\jobportal\JobportalApplication.class
+com\kiran\jobportal\entity\User.class
+com\kiran\jobportal\repository\UserRepository.class
+com\kiran\jobportal\controller\AuthController.class
+com\kiran\jobportal\controller\HomeController.class
+com\kiran\jobportal\service\UserService.class
